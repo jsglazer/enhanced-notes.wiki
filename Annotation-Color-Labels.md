@@ -7,9 +7,9 @@ In Zotero, you can highlight text inside PDF files using different colors. Bette
 ## Semantic Labels
 
 You can assign custom text labels to Zotero's default highlight colors (e.g. Yellow, Red, Green, Blue) in the plugin settings:
-- **Yellow** $\rightarrow$ "Important"
-- **Red** $\rightarrow$ "Question / Disagree"
-- **Green** $\rightarrow$ "Methodology"
+- **Yellow** → "Important"
+- **Red** → "Question / Disagree"
+- **Green** → "Methodology"
 
 These labels can then be automatically prefixed to annotations when they are exported to Markdown or note content, providing instant context to your reading highlights.
 

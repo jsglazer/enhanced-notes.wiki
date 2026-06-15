@@ -50,7 +50,7 @@ Depending on the template name's prefix, different variables are injected:
 | `item.year` | 4-digit year extracted from the date. |
 | `item.tags` | Array of tag strings. |
 | `item.abstract` | Abstract content. |
-| `item.citekey` | Better BibTeX key $\rightarrow$ `extra` "Citation Key:" $\rightarrow$ native `citationKey`. |
+| `item.citekey` | Better BibTeX key → `extra` "Citation Key:" → native `citationKey`. |
 | `item.collections` | Array of collection names the item belongs to. |
 | `item.doi`, `item.url`, `item.itemType`, `item.key` | Metadata identifiers. |
 
@@ -72,9 +72,18 @@ In addition to standard [LiquidJS built-in filters](https://liquidjs.com/filters
 
 ---
 
+## Authoring in the Template Editor
+
+The Template Editor has a live preview plus two aids that share one catalog (so they never drift):
+
+- **Autocomplete** — type-ahead for variables, fields, filters, and tags as you type inside `{{ … }}` / `{% … %}` (Ctrl-Space to trigger).
+- **Click-to-insert palette** — a grouped panel below the editor (Syntax / Variables / Item fields / Note fields / Filters / Tags) whose buttons insert ready-to-use Liquid at the cursor; hover a button for its description.
+
+---
+
 ## Built-In (System) Templates
 
-Better Notes utilizes reserved template names to run automatically at specific times. You can inspect or customize these in the Template Editor, though they are reset to defaults upon Zotero restart:
+Better Notes uses reserved template names to run automatically at specific times. You **can** open and edit these in the Template Editor, and your edits **persist across restarts** (e.g. customize your export filename format). Their **names are reserved** (you can't rename or delete a system template), and **Options → Reset** restores the shipped default at any time:
 
 | Template | Triggered When... | Context Received | Output |
 |---|---|---|---|

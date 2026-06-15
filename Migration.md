@@ -15,9 +15,8 @@ This version is a modernized, streamlined rebuild focusing on **security, effici
 | **Sync Efficiency** | O(N) periodic polling and hashing of *every* file and note | Event-driven exports + **stat-gated (mtime)** checks | Eliminated CPU and disk churn. Sync checks only files that actually changed on disk. |
 | **Background Sync** | Polling only ran when Zotero window was active | **Background sync** runs while Zotero is unfocused | Edits made in external editors (e.g. Obsidian) flow back into Zotero immediately. |
 | **Merge Logic** | 2-way diff modal on *any* concurrent change | **Automatic 3-way merge** (`diff3`) | Sync automatically integrates concurrent, non-overlapping edits, only prompting on line-level conflicts. |
-| **Sync Storage** | Saved notes' state directly in global `prefs.js` | Saved in the bundled database (IndexedDB via Dexie) | Keeps preferences files clean and prevents Zotero startup lag as sync lists grow. |
-| **Front-Matter** | Injected `$version`, `$libraryID`, etc. into Markdown | Slim, human-readable Markdown front-matter | Removes plugin-internal clutter from your Obsidian vault. |
-| **Startup / Performance** | All modules loaded eagerly at startup | Lazy-loading of heavy exporters (DOCX, FreeMind) | Faster Zotero startup and lower runtime memory usage. |
+| **Sync Storage** | Sync/template state read and written directly through `prefs.js` at many call sites | Centralized behind a single `KVStore` seam (`LargePrefHelper`); a database backend is a contained, deferred drop-in | One isolated, swappable storage layer instead of scattered preference access (a DB swap is future groundwork, not yet shipped). |
+| **Front-Matter** | Injected `$version`, `$libraryID`, etc. into Markdown | Slim, human-readable Markdown front-matter (`tags`, `parent`, `collections`, optional `CitationKey`) | Removes plugin-internal clutter from your Obsidian vault. |
 
 ---
 

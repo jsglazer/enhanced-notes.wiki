@@ -37,6 +37,7 @@ Use the links below to explore the detailed documentation for each of the core f
 
 | Shortcut | Action |
 |---|---|
+| `⌃⌥L` | Open the Link Creator |
 | `⌃⌥S` | Run sync (syncs all notes immediately) |
 | `⌃⌥M` | Open Sync Manager |
 | `⌃⌥T` | Open Template Editor |
