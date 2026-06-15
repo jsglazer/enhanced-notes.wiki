@@ -4,6 +4,8 @@ Welcome to the **Better Notes** wiki! Better Notes is a Zotero plugin designed t
 
 This is a fork of windingwind's original `zotero-better-notes` plugin. It introduces a sandboxed Liquid template engine, native annotation color labels, multiple notes per item, automatic 3-way sync merge, and cleaner Obsidian exports.
 
+If you are upgrading from windingwind's legacy plugin, please read the **[[Migration]]** guide first.
+
 ---
 
 ## Features Reference
