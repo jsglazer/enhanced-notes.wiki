@@ -1,6 +1,6 @@
 # Note Linking
 
-Better Notes supports full bidirectional linking between Zotero notes, enabling you to build a structured web of knowledge directly within your bibliography manager.
+Enhanced Notes supports full bidirectional linking between Zotero notes, enabling you to build a structured web of knowledge directly within your bibliography manager.
 
 ---
 

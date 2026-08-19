@@ -1,6 +1,6 @@
 # Note Templates (Liquid)
 
-Better Notes templates let you generate note content (and exported filenames/contents) dynamically from your Zotero items. Templates are written in a **sandboxed Liquid** language (using [LiquidJS](https://liquidjs.com/)), which replaces the legacy arbitrary-JavaScript template engine for safety and simplicity.
+Enhanced Notes templates let you generate note content (and exported filenames/contents) dynamically from your Zotero items. Templates are written in a **sandboxed Liquid** language (using [LiquidJS](https://liquidjs.com/)), which replaces the legacy arbitrary-JavaScript template engine for safety and simplicity.
 
 ---
 
@@ -61,7 +61,7 @@ Available fields include: `note.title`, `note.tags`, `note.key`, `note.parentTit
 
 ## Filters
 
-In addition to standard [LiquidJS built-in filters](https://liquidjs.com/filters/overview.html) (like `join`, `upcase`, `truncate`, and `date`), Better Notes provides several custom filters:
+In addition to standard [LiquidJS built-in filters](https://liquidjs.com/filters/overview.html) (like `join`, `upcase`, `truncate`, and `date`), Enhanced Notes provides several custom filters:
 
 | Filter | Effect |
 |---|---|
@@ -83,7 +83,7 @@ The Template Editor has a live preview plus two aids that share one catalog (so 
 
 ## Built-In (System) Templates
 
-Better Notes uses reserved template names to run automatically at specific times. You **can** open and edit these in the Template Editor, and your edits **persist across restarts** (e.g. customize your export filename format). Their **names are reserved** (you can't rename or delete a system template), and **Options → Reset** restores the shipped default at any time:
+Enhanced Notes uses reserved template names to run automatically at specific times. You **can** open and edit these in the Template Editor, and your edits **persist across restarts** (e.g. customize your export filename format). Their **names are reserved** (you can't rename or delete a system template), and **Options → Reset** restores the shipped default at any time:
 
 | Template | Triggered When... | Context Received | Output |
 |---|---|---|---|

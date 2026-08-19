@@ -1,6 +1,6 @@
 # Command Palette
 
-Better Notes features an interactive command palette in the note editor to quickly apply formatting, insert links, or execute commands without using the mouse.
+Enhanced Notes features an interactive command palette in the note editor to quickly apply formatting, insert links, or execute commands without using the mouse.
 
 ---
 

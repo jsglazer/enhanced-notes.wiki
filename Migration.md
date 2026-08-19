@@ -1,4 +1,4 @@
-# Migrating to the New Better Notes
+# Migrating to the New Enhanced Notes
 
 This page outlines how to transition from **windingwind's original `zotero-better-notes`** plugin to this updated fork. It explains the core architectural improvements, how note templates differ in the new sandboxed model, and how to migrate your existing notes, sync links, and templates.
 
@@ -57,7 +57,7 @@ Before starting, make a backup of:
 - Any custom JavaScript templates you want to preserve (copy their raw text to a safe place).
 
 ### 2. Install the New Version
-1. Download the latest `better-notes.xpi` from the [releases page](https://github.com/jsglazer/better-notes/releases).
+1. Download the latest `enhanced-notes.xpi` from the [releases page](https://github.com/jsglazer/enhanced-notes/releases).
 2. In Zotero: **Tools → Plugins → gear icon → Install Plugin From File**.
 3. Select the `.xpi` file. (The new version will safely overwrite and replace the old plugin).
 4. Restart Zotero.

@@ -1,6 +1,6 @@
 # Export
 
-Better Notes provides robust tools to export Zotero notes to a variety of document and markup formats, ensuring that your research notes are portable and ready for publication or sharing.
+Enhanced Notes provides robust tools to export Zotero notes to a variety of document and markup formats, ensuring that your research notes are portable and ready for publication or sharing.
 
 ---
 

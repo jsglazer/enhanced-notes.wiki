@@ -1,6 +1,6 @@
 # Multiple Notes per Item
 
-Better Notes lets you create and manage multiple independent notes under a single Zotero library item. This is especially useful for separating reading notes, vocabulary lists, experimental observations, or task trackers related to the same source.
+Enhanced Notes lets you create and manage multiple independent notes under a single Zotero library item. This is especially useful for separating reading notes, vocabulary lists, experimental observations, or task trackers related to the same source.
 
 ---
 

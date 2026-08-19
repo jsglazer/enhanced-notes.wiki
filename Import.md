@@ -1,6 +1,6 @@
 # Import
 
-Better Notes makes it easy to bring external research notes back into Zotero.
+Enhanced Notes makes it easy to bring external research notes back into Zotero.
 
 ---
 

@@ -1,6 +1,6 @@
 # Workspace
 
-Better Notes provides a dedicated, full-featured workspace to manage, write, and organize your research notes.
+Enhanced Notes provides a dedicated, full-featured workspace to manage, write, and organize your research notes.
 
 ---
 
