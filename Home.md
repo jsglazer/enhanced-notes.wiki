@@ -1,8 +1,10 @@
 # Enhanced Notes Wiki
 
-Welcome to the **Enhanced Notes** wiki! Enhanced Notes is a Zotero plugin designed to expand the capabilities of native Zotero notes and sync them seamlessly to external applications (like Obsidian). 
+Welcome to the **Enhanced Notes** wiki! Enhanced Notes is a Zotero plugin designed to expand the capabilities of native Zotero notes and sync them seamlessly to external applications (like Obsidian).
 
-This is a fork of windingwind's original `zotero-better-notes` plugin. It introduces a sandboxed Liquid template engine, native annotation color labels, multiple notes per item, automatic 3-way sync merge, and cleaner Obsidian exports.
+This is an independently maintained fork of windingwind's original `zotero-better-notes` plugin, reusing substantial portions of that codebase — full credit to windingwind for the original plugin. Enhanced Notes introduces a sandboxed Liquid template engine, native annotation color labels, multiple notes per item, automatic 3-way sync merge, and cleaner Obsidian exports.
+
+Enhanced Notes is not affiliated with or endorsed by windingwind — please file Enhanced Notes-specific issues and questions on [this repo's issue tracker](https://github.com/jsglazer/enhanced-notes/issues), not upstream.
 
 If you are upgrading from windingwind's legacy plugin, please read the **[[Migration]]** guide first.
 
